@@ -1,0 +1,57 @@
+
+a{
+    text-decoration: none;
+}
+.btn.btn-outline-secondary{
+    border: solid 1px black;
+}
+.btn.btn-primary{
+    background-color: #651FFF;
+}
+.my-text-color{
+    color: #651FFF;
+}
+
+
+.banner,
+.hero,
+.lighting{
+    padding: 100px 0px;
+}
+/* banner */
+.banner{
+    background-color: #EBE5FA;
+}
+.banner-wrapper h1{
+color: #0E0F10;
+font-size: 56px;
+font-weight: 700;
+}
+.banner-wrapper p{
+    font-size: 20px;
+}
+/* lighting */
+.lighting h1{
+    color: #0B0D0E;
+}
+
+/* lighting */
+.lighting-wrapper > div > div > div {
+    background-color: #651FFF;
+    padding: 60px;
+    border-radius: 30px;
+    color: #ffffff;
+}
+
+.lighting-wrapper a{
+    color: #ffffff;
+}
+
+
+
+/* banner */
+@media screen and (max-width: 992px){
+.banner-wrapper h1{
+    font-size: 42px;
+}
+} 
